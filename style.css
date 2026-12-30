@@ -1688,3 +1688,10 @@ textarea:focus-visible {
 
 .not-found { min-height: 72vh; border-bottom: 0; }
 .not-found .hero-actions { margin-top: 34px; }
+
+/* ---------- Footer on phones: text on its own row, links side by side ---------- */
+
+@media (max-width: 600px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px 24px; }
+  .footer-brand { grid-column: 1 / -1; }
+}

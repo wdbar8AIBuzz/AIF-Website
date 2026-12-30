@@ -36,5 +36,11 @@ script.js     Headline rewrite, ticker, menu, reveals, form
 
 TO PUBLISH ONLINE
 -----------------
-Drag this whole folder onto netlify.com/drop, or push to
-GitHub Pages.
+The site runs on GitHub Pages. Anything pushed to the main branch
+goes live at aifumn.org in about a minute.
+
+WHEN AN EVENT CHANGES
+---------------------
+events.html has two copies of the next event: the one people see, and
+one for search engines near the top (application/ld+json). Update both,
+and the page's date in sitemap.xml.
