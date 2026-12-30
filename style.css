@@ -836,7 +836,7 @@ textarea:focus-visible {
 }
 .team-role {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.7rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--maroon);
@@ -867,7 +867,7 @@ textarea:focus-visible {
 .team-previous-head p { margin-top: 10px; color: var(--ink-soft); }
 .team-grid.team-grid-previous { grid-template-columns: repeat(6, 1fr); gap: 28px 20px; }
 .team-grid-previous .team-card h3 { font-size: 1.15rem; margin-top: 14px; }
-.team-grid-previous .team-role { font-size: 0.62rem; letter-spacing: 0.12em; line-height: 1.6; }
+.team-grid-previous .team-role { font-size: 0.7rem; letter-spacing: 0.05em; line-height: 1.6; }
 
 @media (max-width: 1000px) {
   .team-grid.team-grid-previous { grid-template-columns: repeat(3, 1fr); }
