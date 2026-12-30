@@ -16,6 +16,23 @@
   <meta name="description" content="AIF workshops, guest speakers, and events at the University of Minnesota." />
   <link rel="icon" type="image/png" href="assets/images/brand/aif-logo.png" />
   <link rel="stylesheet" href="style.css" />
+  <style>
+    .event-list .event-row {
+      grid-template-columns: 150px minmax(0, 1fr) 24px;
+    }
+    @media (max-width: 1100px) {
+      .event-list .event-row {
+        grid-template-columns: 130px minmax(0, 1fr) 20px;
+      }
+    }
+    @media (max-width: 640px) {
+      .event-list .event-row {
+        grid-template-columns: 1fr;
+      }
+      .event-list .event-body { grid-column: auto; }
+      .event-list .tick { display: none; }
+    }
+  </style>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -68,7 +85,7 @@
       <p class="eyebrow">Fall 2026</p>
       <h1 class="display">The <em>calendar.</em></h1>
       <p class="page-lead">
-        A look back at the guest speakers, workshops, and hands-on consulting sessions from AIF’s inaugural semester.
+        A look back at the guest speakers, workshops, and hands-on project sessions from AIF’s inaugural semester.
       </p>
     </div>
   </section>
@@ -83,11 +100,7 @@
         <article class="event-row reveal">
           <p class="ledger-tag">SPEAKER</p>
 
-          <p class="event-date">
-            WED SEPT 16 · 6–7 PM
-          </p>
-
-          <div class="event-body">
+            <div class="event-body">
             <h3>Tania Bedrax-Weiss — Google DeepMind</h3>
 
             <p class="event-desc">
@@ -103,11 +116,7 @@
         <article class="event-row reveal">
           <p class="ledger-tag">SPEAKER</p>
 
-          <p class="event-date">
-            WED SEPT 23 · 6–7 PM
-          </p>
-
-          <div class="event-body">
+            <div class="event-body">
             <h3>David Boneparth — Ameriprise Financial</h3>
 
             <p class="event-desc">
@@ -123,15 +132,11 @@
         <article class="event-row reveal">
           <p class="ledger-tag">WORKSHOP</p>
 
-          <p class="event-date">
-            WED SEPT 30 · 6–7 PM
-          </p>
-
-          <div class="event-body">
+            <div class="event-body">
             <h3>Prompt Engineering Workshop</h3>
 
             <p class="event-desc">
-              A hands-on workshop led by Carlson Business Analytics Professor David Mathias focused on practical prompt engineering techniques and getting better results from generative AI tools. Hanson Hall 1-102.
+              A hands-on workshop led by Carlson Business Analytics Professor David Mathias focused on practical prompt engineering techniques and getting better results from generative AI tools.
             </p>
           </div>
 
@@ -141,17 +146,13 @@
 
         <!-- AIF PROJECT KICKOFF -->
         <article class="event-row reveal">
-          <p class="ledger-tag">CONSULTING</p>
+          <p class="ledger-tag">PROJECTS</p>
 
-          <p class="event-date">
-            WED OCT 14 · 6–7 PM
-          </p>
-
-          <div class="event-body">
+            <div class="event-body">
             <h3>Entravia &amp; StartANew MN — Project Kickoff</h3>
 
             <p class="event-desc">
-              AIF introduced its consulting projects with Entravia and StartANew MN, giving members the opportunity to apply AI and finance skills to real organizational challenges. Hanson Hall 1-105.
+              AIF introduced its projects with Entravia and StartANew MN, giving members the opportunity to apply AI and finance skills to real organizational challenges.
             </p>
           </div>
 
@@ -163,15 +164,11 @@
         <article class="event-row reveal">
           <p class="ledger-tag">SPEAKER</p>
 
-          <p class="event-date">
-            WED OCT 21 · 6–7 PM
-          </p>
-
-          <div class="event-body">
+            <div class="event-body">
             <h3>Nicolas Suarez — M&amp;A and Strategic Finance</h3>
 
             <p class="event-desc">
-              Fractional CFO and M&amp;A leader Nicolas Suarez joined AIF to discuss acquisitions, financial strategy, entrepreneurship, and the role of AI in business. Hanson Hall 1-105.
+              Fractional CFO and M&amp;A leader Nicolas Suarez joined AIF to discuss acquisitions, financial strategy, entrepreneurship, and the role of AI in business.
             </p>
           </div>
 
@@ -179,19 +176,15 @@
         </article>
 
 
-        <!-- CONSULTING PROJECT DEVELOPMENT -->
+        <!-- PROJECT DEVELOPMENT -->
         <article class="event-row reveal">
-          <p class="ledger-tag">CONSULTING</p>
+          <p class="ledger-tag">PROJECTS</p>
 
-          <p class="event-date">
-            WED NOV 4 · 6–7 PM
-          </p>
-
-          <div class="event-body">
+            <div class="event-body">
             <h3>Entravia &amp; StartANew MN — Project Development</h3>
 
             <p class="event-desc">
-              Members continued hands-on work on AIF's consulting projects, collaborating with their teams and applying AI tools to real-world business challenges. Hanson Hall 1-104.
+              Members continued hands-on work on AIF's projects, collaborating with their teams and applying AI tools to real-world business challenges.
             </p>
           </div>
 
@@ -203,15 +196,11 @@
         <article class="event-row reveal">
           <p class="ledger-tag">SPEAKER</p>
 
-          <p class="event-date">
-            WED NOV 11 · 6–7 PM
-          </p>
-
-          <div class="event-body">
+            <div class="event-body">
             <h3>Bob Huff — Cargill</h3>
 
             <p class="event-desc">
-              Bob Huff, Global Learning &amp; Development Manager at Cargill, led an interactive conversation on AI in the workplace, leadership, organizational change, and how teams can embrace new technologies. Hanson Hall 1-105.
+              Bob Huff, Global Learning &amp; Development Manager at Cargill, led an interactive conversation on AI in the workplace, leadership, organizational change, and how teams can embrace new technologies.
             </p>
           </div>
 
