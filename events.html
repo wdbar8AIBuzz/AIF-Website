@@ -16,23 +16,6 @@
   <meta name="description" content="AIF workshops, guest speakers, and events at the University of Minnesota." />
   <link rel="icon" type="image/png" href="assets/images/brand/aif-logo.png" />
   <link rel="stylesheet" href="style.css" />
-  <style>
-    .event-list .event-row {
-      grid-template-columns: 150px minmax(0, 1fr) 24px;
-    }
-    @media (max-width: 1100px) {
-      .event-list .event-row {
-        grid-template-columns: 130px minmax(0, 1fr) 20px;
-      }
-    }
-    @media (max-width: 640px) {
-      .event-list .event-row {
-        grid-template-columns: 1fr;
-      }
-      .event-list .event-body { grid-column: auto; }
-      .event-list .tick { display: none; }
-    }
-  </style>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -82,137 +65,108 @@
     </div>
 
     <div class="container">
-      <p class="eyebrow">Fall 2026</p>
+      <p class="eyebrow">Spring 2027</p>
       <h1 class="display">The <em>calendar.</em></h1>
       <p class="page-lead">
-        A look back at the guest speakers, workshops, and hands-on project sessions from AIF’s inaugural semester.
+        Guest speakers and hands-on AI workshops, open to every University of Minnesota student.
       </p>
     </div>
   </section>
 
-  <!-- EVENT LEDGER -->
+  <!-- EVENTS -->
   <section class="section">
     <div class="container">
 
-      <div class="event-list">
+      <!-- UPCOMING: copy one article per event, soonest first -->
+      <div class="event-list event-list-upcoming">
 
-        <!-- TANIA BEDRAX-WEISS -->
         <article class="event-row reveal">
-          <p class="ledger-tag">SPEAKER</p>
-
-            <div class="event-body">
-            <h3>Tania Bedrax-Weiss — Google DeepMind</h3>
-
+          <p class="event-date"><time datetime="2027-01-26T18:30-06:00">Tue, Jan 26<br />6:30–7:30 PM</time></p>
+          <div class="event-body">
+            <p class="ledger-tag">Speaker</p>
+            <h3>Michelle Tran Maryns — Minnesota Council on Foundations</h3>
             <p class="event-desc">
-              AIF launched its first semester with Tania Bedrax-Weiss, Senior Director of Research at Google DeepMind, for a conversation on artificial intelligence, emerging technology, and where the field is heading.
+              Our first meeting of the semester. Michelle is President of the Minnesota Council on Foundations and founder of We Sparkle, which builds AI tools for small businesses. Held with AI in Business and Business for Good.
             </p>
+            <p class="event-place">Hanson Hall, Room 105</p>
           </div>
-
-          <span class="tick" aria-hidden="true">→</span>
         </article>
 
-
-        <!-- DAVID BONEPARTH -->
         <article class="event-row reveal">
-          <p class="ledger-tag">SPEAKER</p>
-
-            <div class="event-body">
-            <h3>David Boneparth — Ameriprise Financial</h3>
-
+          <p class="event-date">Feb–Apr</p>
+          <div class="event-body">
+            <p class="ledger-tag">Meetings</p>
+            <h3>More dates on the way</h3>
             <p class="event-desc">
-              AIF welcomed David Boneparth, AI &amp; Technology Leader at Ameriprise Financial, for a live discussion on how artificial intelligence is being applied in financial services and how technology is changing the industry.
+              We’re planning a meeting about every two weeks this spring, together with AI in Business. Dates go up here as they’re confirmed.
             </p>
           </div>
-
-          <span class="tick" aria-hidden="true">→</span>
-        </article>
-
-
-        <!-- PROMPT ENGINEERING WORKSHOP -->
-        <article class="event-row reveal">
-          <p class="ledger-tag">WORKSHOP</p>
-
-            <div class="event-body">
-            <h3>Prompt Engineering Workshop</h3>
-
-            <p class="event-desc">
-              A hands-on workshop led by Carlson Business Analytics Professor David Mathias focused on practical prompt engineering techniques and getting better results from generative AI tools.
-            </p>
-          </div>
-
-          <span class="tick" aria-hidden="true">→</span>
-        </article>
-
-
-        <!-- AIF PROJECT KICKOFF -->
-        <article class="event-row reveal">
-          <p class="ledger-tag">PROJECTS</p>
-
-            <div class="event-body">
-            <h3>Entravia &amp; StartANew MN — Project Kickoff</h3>
-
-            <p class="event-desc">
-              AIF introduced its projects with Entravia and StartANew MN, giving members the opportunity to apply AI and finance skills to real organizational challenges.
-            </p>
-          </div>
-
-          <span class="tick" aria-hidden="true">→</span>
-        </article>
-
-
-        <!-- NICOLAS SUAREZ -->
-        <article class="event-row reveal">
-          <p class="ledger-tag">SPEAKER</p>
-
-            <div class="event-body">
-            <h3>Nicolas Suarez — M&amp;A and Strategic Finance</h3>
-
-            <p class="event-desc">
-              Fractional CFO and M&amp;A leader Nicolas Suarez joined AIF to discuss acquisitions, financial strategy, entrepreneurship, and the role of AI in business.
-            </p>
-          </div>
-
-          <span class="tick" aria-hidden="true">→</span>
-        </article>
-
-
-        <!-- PROJECT DEVELOPMENT -->
-        <article class="event-row reveal">
-          <p class="ledger-tag">PROJECTS</p>
-
-            <div class="event-body">
-            <h3>Entravia &amp; StartANew MN — Project Development</h3>
-
-            <p class="event-desc">
-              Members continued hands-on work on AIF's projects, collaborating with their teams and applying AI tools to real-world business challenges.
-            </p>
-          </div>
-
-          <span class="tick" aria-hidden="true">→</span>
-        </article>
-
-
-        <!-- BOB HUFF -->
-        <article class="event-row reveal">
-          <p class="ledger-tag">SPEAKER</p>
-
-            <div class="event-body">
-            <h3>Bob Huff — Cargill</h3>
-
-            <p class="event-desc">
-              Bob Huff, Global Learning &amp; Development Manager at Cargill, led an interactive conversation on AI in the workplace, leadership, organizational change, and how teams can embrace new technologies.
-            </p>
-          </div>
-
-          <span class="tick" aria-hidden="true">→</span>
         </article>
 
       </div>
 
       <p class="events-note reveal">
-        AIF brings students together for workshops, speakers, and real-world project work.
-        <a href="contact.html">Join AIF</a> to get meeting details and updates.
+        <a href="contact.html">Join AIF</a> to get dates and rooms by email.
       </p>
+
+      <!-- PAST: move events here once they've happened -->
+      <details class="past-events">
+        <summary>
+          <span class="past-events-title">Past events</span>
+          <span class="past-events-meta">Fall 2026 · 7 events</span>
+        </summary>
+        <div class="past-events-list">
+          <article class="past-event">
+            <p class="ledger-tag">SPEAKER</p>
+            <div>
+              <h3>Tania Bedrax-Weiss — Google DeepMind</h3>
+              <p>AIF launched its first semester with Tania Bedrax-Weiss, Senior Director of Research at Google DeepMind, for a conversation on artificial intelligence, emerging technology, and where the field is heading.</p>
+            </div>
+          </article>
+          <article class="past-event">
+            <p class="ledger-tag">SPEAKER</p>
+            <div>
+              <h3>David Boneparth — Ameriprise Financial</h3>
+              <p>AIF welcomed David Boneparth, AI &amp; Technology Leader at Ameriprise Financial, for a live discussion on how artificial intelligence is being applied in financial services and how technology is changing the industry.</p>
+            </div>
+          </article>
+          <article class="past-event">
+            <p class="ledger-tag">WORKSHOP</p>
+            <div>
+              <h3>Prompt Engineering Workshop</h3>
+              <p>A hands-on workshop led by Carlson Business Analytics Professor David Mathias focused on practical prompt engineering techniques and getting better results from generative AI tools.</p>
+            </div>
+          </article>
+          <article class="past-event">
+            <p class="ledger-tag">PROJECTS</p>
+            <div>
+              <h3>Entravia &amp; StartANew MN — Project Kickoff</h3>
+              <p>AIF introduced its projects with Entravia and StartANew MN, giving members the opportunity to apply AI and finance skills to real organizational challenges.</p>
+            </div>
+          </article>
+          <article class="past-event">
+            <p class="ledger-tag">SPEAKER</p>
+            <div>
+              <h3>Nicolas Suarez — M&amp;A and Strategic Finance</h3>
+              <p>Fractional CFO and M&amp;A leader Nicolas Suarez joined AIF to discuss acquisitions, financial strategy, entrepreneurship, and the role of AI in business.</p>
+            </div>
+          </article>
+          <article class="past-event">
+            <p class="ledger-tag">PROJECTS</p>
+            <div>
+              <h3>Entravia &amp; StartANew MN — Project Development</h3>
+              <p>Members continued hands-on work on AIF's projects, collaborating with their teams and applying AI tools to real-world business challenges.</p>
+            </div>
+          </article>
+          <article class="past-event">
+            <p class="ledger-tag">SPEAKER</p>
+            <div>
+              <h3>Bob Huff — Cargill</h3>
+              <p>Bob Huff, Global Learning &amp; Development Manager at Cargill, led an interactive conversation on AI in the workplace, leadership, organizational change, and how teams can embrace new technologies.</p>
+            </div>
+          </article>
+        </div>
+      </details>
 
     </div>
   </section>
@@ -269,7 +223,7 @@
 
 
       <div class="footer-bottom">
-        <p>© 2026 AI in Finance — University of Minnesota</p>
+        <p>© 2027 AI in Finance — University of Minnesota</p>
         <p>Made with care by the <span>AIF Board</span></p>
       </div>
 

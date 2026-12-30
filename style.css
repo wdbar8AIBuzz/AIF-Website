@@ -574,7 +574,7 @@ textarea:focus-visible {
 
 .events-hero {
   position: relative;
-  overflow: visible;
+  overflow-x: clip; /* sketch runs past the edge; stops a sideways scrollbar */
   isolation: isolate;
 }
 .events-hero::after {
@@ -702,6 +702,60 @@ textarea:focus-visible {
 }
 .events-note a { color: var(--maroon); border-bottom: 1px solid var(--gold); }
 
+/* Upcoming events: date column + details */
+.event-list-upcoming .event-row {
+  grid-template-columns: 170px minmax(0, 1fr);
+  align-items: start;
+}
+.event-list-upcoming .event-date { color: var(--maroon); line-height: 1.8; }
+.event-list-upcoming .ledger-tag { margin-bottom: 10px; }
+.event-place { margin-top: 12px; font-size: 0.95rem; font-weight: 500; }
+
+/* Past events dropdown */
+.past-events {
+  margin-top: 72px;
+  border-top: 1px solid var(--hairline);
+  border-bottom: 1px solid var(--hairline);
+}
+.past-events summary {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  padding: 20px 0;
+  cursor: pointer;
+  list-style: none;
+}
+.past-events summary::-webkit-details-marker { display: none; }
+.past-events summary::after {
+  content: "+";
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 1.2rem;
+  line-height: 1;
+  color: var(--maroon);
+}
+.past-events[open] summary::after { content: "\2212"; }
+.past-events summary:focus-visible { outline: 2px solid var(--maroon); outline-offset: 4px; }
+.past-events-title { font-family: var(--font-display); font-size: 1.35rem; line-height: 1.2; }
+.past-events-meta { font-size: 0.86rem; color: var(--ink-soft); }
+.past-event {
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr);
+  gap: 6px 28px;
+  padding: 18px 0;
+  border-top: 1px solid var(--hairline);
+}
+.past-event .ledger-tag { padding-top: 5px; }
+.past-event h3 { font-size: 1rem; font-weight: 500; line-height: 1.4; }
+.past-event div p { margin-top: 4px; max-width: 640px; font-size: 0.88rem; line-height: 1.6; color: var(--ink-soft); }
+
+@media (max-width: 820px) {
+  .event-list-upcoming .event-row,
+  .past-event { grid-template-columns: 1fr; }
+  .event-list-upcoming .event-row .event-body { grid-column: auto; }
+  .event-list-upcoming .event-row .event-date { grid-row: auto; }
+}
+
 
 /* ---------- Leadership hero monogram watermark ---------- */
 
@@ -760,6 +814,7 @@ textarea:focus-visible {
 }
 /* Shown until a member sends a headshot */
 .team-photo-initials {
+  background: #fff; /* same as the headshot backdrops */
   display: grid;
   place-items: center;
   font-family: var(--font-display);
@@ -798,6 +853,27 @@ textarea:focus-visible {
   color: var(--ink-faint);
   margin-top: 5px;
   font-weight: 400;
+}
+
+/* ---------- Previous leadership ---------- */
+
+.team-previous { padding-top: 0; }
+.team-previous-head {
+  padding-top: 64px;
+  margin-bottom: 36px;
+  border-top: 1px solid var(--hairline);
+}
+.team-previous-head h2 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); }
+.team-previous-head p { margin-top: 10px; color: var(--ink-soft); }
+.team-grid.team-grid-previous { grid-template-columns: repeat(6, 1fr); gap: 28px 20px; }
+.team-grid-previous .team-card h3 { font-size: 1.15rem; margin-top: 14px; }
+.team-grid-previous .team-role { font-size: 0.62rem; letter-spacing: 0.12em; line-height: 1.6; }
+
+@media (max-width: 1000px) {
+  .team-grid.team-grid-previous { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 480px) {
+  .team-grid.team-grid-previous { grid-template-columns: repeat(2, 1fr); }
 }
 
 /* ---------- Contact ---------- */
